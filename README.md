@@ -41,7 +41,7 @@ Rewriting a CV for every application is slow, and it is easy to drift: a skill g
 <br>
 
 ```text
-CV-Tailor/
+CV_Tailor/
 ├── README.md
 ├── .gitignore                         # Keeps profile/ contents and applications/ out of git
 ├── .claude/
@@ -88,8 +88,8 @@ CV-Tailor/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/FabioS08/CV-Tailor.git
-cd CV-Tailor
+git clone https://github.com/FabioS08/CV_Tailor.git
+cd CV_Tailor
 ```
 
 ### 2. Install a LaTeX Compiler (Recommended)
