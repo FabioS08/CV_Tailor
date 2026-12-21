@@ -72,7 +72,7 @@ CV-Tailor/
 │       └── privacy-it.tex             # Optional: Italian GDPR clause
 │
 └── applications/                      # One folder per offer (git-ignored)
-    └── <date>-<company>-<role>/
+    └── <date>_<company>_<role>/
         ├── offer.md                   # Full offer text, URL and date
         ├── cv/                        # The tailored LaTeX project
         ├── cv.pdf                     # Compiled CV
@@ -134,7 +134,7 @@ In Claude Code, paste the job offer text or its URL. That's it: the `tailor-cv` 
 
 Claude will:
 
-1. **Save the offer** to `applications/<date>-<company>-<role>/offer.md`.
+1. **Save the offer** to `applications/<date>_<company>_<role>/offer.md`.
 2. **Match** each requirement to your strongest evidence in `facts.md`.
 3. **Ask** in one message about anything important that may be true but isn't in your profile, and save your answers to `facts.md`.
 4. **Choose the structure** for the role (e.g. Education first for a research residency, Projects above Experience when they are stronger evidence).
