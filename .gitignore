@@ -1,0 +1,17 @@
+# Personal data: kept out of git by default.
+# If that repo is private and you want these backed up, delete this block.
+profile/links.md
+profile/facts.md
+profile/sources/*
+!profile/sources/.gitkeep
+applications/*
+!applications/.gitkeep
+
+# LaTeX build output
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
