@@ -12,6 +12,10 @@
 
 ### *One profile to rule them all, one profile to find them, one profile to tailor them all, and in LaTeX bind them.*
 
+<p align="center">
+  <img src="assets/demo.gif" alt="CV Tailor in four steps: paste a job offer, match each requirement to evidence in your profile, get a one-page tailored CV, and receive cv.pdf, overleaf.zip, notes.md and offer.md" width="100%">
+</p>
+
 Rewriting a CV for every application is slow, and it is easy to drift: a skill gets inflated here, a date gets rounded there, and then you have to defend it in the interview.
 
 **CV Tailor** keeps everything known about you in a single fact file, with a source next to every line, and builds each CV only from it:
@@ -43,6 +47,8 @@ Rewriting a CV for every application is slow, and it is easy to drift: a skill g
 ```text
 CV_Tailor/
 ├── README.md
+├── assets/
+│   └── demo.gif                       # The animation at the top of this README
 ├── .gitignore                         # Keeps profile/ contents and applications/ out of git
 ├── .claude/
 │   └── skills/
